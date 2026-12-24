@@ -99,7 +99,7 @@
     </section>
     <section class="install" aria-labelledby="install-title">
       <h2 id="install-title">The maintained collection has moved</h2>
-      <p>New builds are now published automatically from the GitHub fork. Existing installations can continue to use the legacy URL below, but should migrate for future updates.</p>
+      <p>New builds are now published automatically from the GitHub fork. Existing installations can continue to use the legacy URL below, but should migrate for future updates. ReadAllComics 1.0.2 is disabled: its former website serves unrelated content. Update immediately or disable the old extension.</p>
       <a class="add" href="https://vishingvell.github.io/Paperback-Extensions-0.8/0.8/">Open the maintained collection</a>
       <p>Open this page on an iPhone or iPad with Paperback 0.8 installed.</p>
       <a href="paperback://addRepo?displayName=Paperback%200.8%20Compatibility%20%28Unofficial%29&amp;url=https%3A%2F%2Fraw.githubusercontent.com%2FVishingvell%2FPaperback-SourceFixes%2Fmain">Install legacy snapshot</a>
@@ -129,7 +129,7 @@
           <li class="source"><span class="source-name">MangaKatana</span><span class="source-version">v3.0.4</span></li>
           <li class="source"><span class="source-name">Mangahub</span><span class="source-version">v3.1.5</span></li>
           <li class="source"><span class="source-name">McReader</span><span class="source-version">v2.0.14</span></li>
-          <li class="source"><span class="source-name">ReadAllComics</span><span class="source-version">v1.0.1</span></li>
+          <li class="source"><span class="source-name">ReadAllComics (Unavailable)</span><span class="source-version">v1.0.2</span></li>
           <li class="source"><span class="source-name">ReadComicsOnline</span><span class="source-version">v2.0.5</span></li>
       </ul>
     </section>
@@ -174,7 +174,7 @@
           item.className = 'source';
           const title = document.createElement('span');
           title.className = 'source-name';
-          title.textContent = source.name;
+          title.textContent = source.name + (source.id === 'ReadAllComics' ? ' (Unavailable)' : '');
           const version = document.createElement('span');
           version.className = 'source-version';
           version.textContent = 'v' + source.version;

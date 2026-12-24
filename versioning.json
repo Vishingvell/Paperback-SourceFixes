@@ -101,13 +101,13 @@
       "id": "ReadAllComics",
       "name": "ReadAllComics",
       "author": "Netsky",
-      "desc": "Unofficial, unverified compatibility update. Extension that pulls manga from readallcomics.com",
+      "desc": "Unofficial, unverified compatibility update. Unavailable \u2014 original website displays unrelated content. Network access disabled for safety.",
       "website": "https://github.com/TheNetsky",
       "contentRating": "EVERYONE",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "icon": "icon.png",
-      "websiteBaseURL": "https://readallcomics.com",
-      "intents": 21
+      "websiteBaseURL": "https://github.com/Vishingvell/Paperback-Extensions-0.8#source-status",
+      "intents": 5
     },
     {
       "id": "ReadComicsOnline",
