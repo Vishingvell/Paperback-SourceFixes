@@ -1,45 +1,36 @@
-# McReader compatibility fix (Paperback 0.8)
+# Paperback 0.8 Compatibility (Unofficial)
 
-> **UNVERIFIED UPDATE — NOT AN OFFICIAL RELEASE.** This independent patch has passed simulated compatibility tests, but has not been verified on a real iPhone or approved by Netsky or Paperback. Back up your library before testing and use at your own risk.
+**Unverified community update. Not an official Paperback or upstream release.** This repository is based on the original [Netsky's Extensions 0.8](https://github.com/TheNetsky/netskys-extensions/tree/0.8). Original source authorship, author links, source IDs and license notices remain unchanged. Thanks to a community extension developer for pointing out that fixes should be made in TypeScript and compiled rather than editing generated JavaScript. That contributor is intentionally not named.
 
-An unofficial compatibility patch for Netsky's McReader extension, preserving the original source ID `McReader` and incrementing the version to `2.0.13`.
+The pinned upstream revision is [25d5ae95f7da714223e593afd4d46a29a38c1bf7](https://github.com/TheNetsky/netskys-extensions/commit/25d5ae95f7da714223e593afd4d46a29a38c1bf7). The upstream LICENSE is retained; the original package metadata also declares GPL-3.0-or-later. No ownership or official endorsement is claimed.
 
 ## Changes
+- Pin compatible Cheerio 1.0.0 and its HTML parser dependencies instead of resolving newer parsers that depend on missing Base64 globals in Paperback 0.8.
+- McReader 2.0.14 implements the current catalogue API, section pagination, search and genre parsing in TypeScript.
+- Rebuild the entire nine-source collection with the Paperback 0.8.7 toolchain. The retained source IDs and content ratings are unchanged. Sources rated ADULT upstream are excluded.
+- Regression tests initialize each compiled bundle without Node Buffer or browser atob, and exercise McReader with synthetic fixtures.
 
-- Starts from the archived October 8, 2025 build (2.0.12) to avoid the newer dependency's unavailable Base64 decoder.
-- Reads the current JSON catalogue and parses `article.comic-card` elements instead of obsolete home-page selectors.
-- Preserves Most Viewed, New and Latest Updated sections and implements pagination, genre browsing, and title search.
-- Leaves existing manga detail and chapter methods unchanged. Uses the catalogue's safe-mode setting.
+The legacy npm dependency audit reported 25 vulnerabilities in the full build dependency tree (including one critical); this is not a security-reviewed release, and their applicability to generated bundles has not been assessed.
 
-## Installation
+The other sources receive a shared build compatibility update only. Their live sites, chapters and iOS behavior are **not** confirmed. This is an experimental community build, not verified by Paperback or the upstream maintainer.
 
-Back up Paperback first. In Settings → Extensions, add this base URL:
-
-```text
-https://raw.githubusercontent.com/Vishingvell/paperback-mcreader-fix/main
+## Build
+See `compat/package.json`, `compat/src/McReader/`, `compat/prepare.mjs` and `compat/test.mjs`. The upstream TypeScript tree is checked out at the pinned revision, source-level changes are applied, and the 0.8.7 toolchain generates the release. Never hand-edit generated source.js files.
+```sh
+git clone https://github.com/TheNetsky/netskys-extensions.git upstream
+git -C upstream checkout 25d5ae95f7da714223e593afd4d46a29a38c1bf7
+node compat/prepare.mjs upstream
+cd upstream
+npm install
+npm run bundle
 ```
 
-Then locate McReader and update/reload the extension. Do not delete saved tracks or library items. Actual iPhone validation is still required.
+## Install (Paperback 0.8 only)
 
-## Validation
+Add this repository URL in Paperback's external sources settings:
 
-- PASS: loads without browser or Node base64 decoders
-- PASS: three Discover sections
-- PASS: uses correct sort for each
-- PASS: deduplicates IDs
-- PASS: decodes HTML titles
-- PASS: normalises relative and protocol-relative covers
-- PASS: pagination stops on final page
-- PASS: title search maps old results
-- PASS: genre tags map from new markup
-- PASS: genre filter encoded
-- PASS: original manga and chapter methods retained
-- PASS: invalid response
-- PASS: upstream HTTP error
-- PASS: zero parser match
+`https://raw.githubusercontent.com/Vishingvell/paperback-mcreader-fix/main`
 
-The current catalogue was also verified to return JSON with HTML card data. All tests used synthetic page responses and a mocked Paperback 0.8 App interface, not a real iPhone. Search, chapter reading and installation must be confirmed on-device.
+[Source-level updates and build instructions](https://github.com/Vishingvell/paperback-mcreader-fix/tree/source-0.8). The published files are generated from TypeScript and passed the synthetic initialization and McReader fixture checks. This still is not verified on an actual iPhone or approved by the upstream developers.
 
-## Attribution
-
-Original McReader extension by Netsky / Paperback contributors, MIT license. Upstream build: https://github.com/TheNetsky/netskys-extensions/blob/01148ddd98f5e990b337ac3d19c6d237d17f8f7b/0.8/McReader/source.js . Original source commit: 3c5b6696d9bba55edeca850c22d234f0df490e60. The separately authored compatibility change adapts to the currently observed catalogue format. See LICENSE. This is not an official Netsky or Paperback release.
+The repository base URL is entered inside Paperback; opening the bare raw URL in a web browser may display a 404 because it is a directory, not a webpage. The [manifest](https://raw.githubusercontent.com/Vishingvell/paperback-mcreader-fix/main/versioning.json) is the actual repository index.

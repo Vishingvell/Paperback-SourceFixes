@@ -1,17 +1,125 @@
 {
-  "buildTime": "2026-12-24T02:59:22.346Z",
+  "buildTime": "2026-12-24T09:34:21.088Z",
   "sources": [
+    {
+      "id": "MangaDemon",
+      "name": "MangaDemon",
+      "author": "Netsky",
+      "desc": "Unofficial, unverified compatibility update. Extension that pulls manga from demonicscans.org",
+      "website": "https://github.com/TheNetsky",
+      "contentRating": "MATURE",
+      "version": "1.1.4",
+      "icon": "icon.png",
+      "tags": [],
+      "websiteBaseURL": "https://demonicscans.org",
+      "intents": 21
+    },
+    {
+      "id": "MangaFox",
+      "name": "MangaFox",
+      "author": "Netsky",
+      "desc": "Unofficial, unverified compatibility update. Extension that pulls manga from fanfox.net",
+      "website": "https://github.com/TheNetsky",
+      "contentRating": "MATURE",
+      "version": "3.0.7",
+      "icon": "icon.png",
+      "tags": [],
+      "websiteBaseURL": "https://fanfox.net",
+      "intents": 21
+    },
+    {
+      "id": "MangaHasu",
+      "name": "MangaHasu",
+      "author": "Netsky",
+      "desc": "Unofficial, unverified compatibility update. Extension that pulls manga from mangahasu.se",
+      "website": "https://github.com/TheNetsky",
+      "contentRating": "MATURE",
+      "version": "2.0.8",
+      "icon": "icon.png",
+      "tags": [],
+      "websiteBaseURL": "https://mangahasu.me",
+      "intents": 21
+    },
+    {
+      "id": "MangaHere",
+      "name": "MangaHere",
+      "author": "Netsky",
+      "desc": "Unofficial, unverified compatibility update. Extension that pulls manga from mangahere.cc",
+      "website": "https://github.com/TheNetsky",
+      "contentRating": "MATURE",
+      "version": "3.0.6",
+      "icon": "icon.png",
+      "tags": [],
+      "websiteBaseURL": "https://www.mangahere.cc",
+      "intents": 21
+    },
+    {
+      "id": "MangaKatana",
+      "name": "MangaKatana",
+      "author": "Netsky",
+      "desc": "Unofficial, unverified compatibility update. Extension that pulls manga from mangakatana.com",
+      "website": "https://github.com/TheNetsky",
+      "contentRating": "MATURE",
+      "version": "3.0.4",
+      "icon": "icon.png",
+      "tags": [],
+      "websiteBaseURL": "https://mangakatana.com",
+      "intents": 21
+    },
+    {
+      "id": "Mangahub",
+      "name": "Mangahub",
+      "author": "Netsky",
+      "desc": "Unofficial, unverified compatibility update. Extension that pulls manga from mangahub.io",
+      "website": "https://github.com/TheNetsky",
+      "contentRating": "MATURE",
+      "version": "3.1.5",
+      "icon": "icon.png",
+      "tags": [
+        {
+          "text": "Buggy",
+          "type": "danger"
+        }
+      ],
+      "websiteBaseURL": "https://mangahub.io",
+      "intents": 21
+    },
     {
       "id": "McReader",
       "name": "McReader",
       "author": "Netsky",
-      "desc": "Unofficial, unverified update for Paperback 0.8; catalogue compatibility fix",
+      "desc": "Unofficial, unverified compatibility update for McReader (Paperback 0.8)",
       "website": "https://github.com/TheNetsky",
       "contentRating": "MATURE",
-      "version": "2.0.13",
+      "version": "2.0.14",
       "icon": "icon.png",
       "tags": [],
       "websiteBaseURL": "https://www.mgeko.cc",
+      "intents": 21
+    },
+    {
+      "id": "ReadAllComics",
+      "name": "ReadAllComics",
+      "author": "Netsky",
+      "desc": "Unofficial, unverified compatibility update. Extension that pulls manga from readallcomics.com",
+      "website": "https://github.com/TheNetsky",
+      "contentRating": "EVERYONE",
+      "version": "1.0.1",
+      "icon": "icon.png",
+      "websiteBaseURL": "https://readallcomics.com",
+      "intents": 21
+    },
+    {
+      "id": "ReadComicsOnline",
+      "name": "ReadComicsOnline",
+      "author": "Netsky",
+      "desc": "Unofficial, unverified compatibility update. Extension that pulls comics from readcomicsonline.ru",
+      "website": "https://github.com/TheNetsky",
+      "contentRating": "MATURE",
+      "version": "2.0.5",
+      "icon": "icon.png",
+      "tags": [],
+      "websiteBaseURL": "https://readcomicsonline.ru",
       "intents": 21
     }
   ],
