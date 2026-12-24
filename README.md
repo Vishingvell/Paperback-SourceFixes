@@ -1,5 +1,7 @@
 # McReader compatibility fix (Paperback 0.8)
 
+> **UNVERIFIED UPDATE — NOT AN OFFICIAL RELEASE.** This independent patch has passed simulated compatibility tests, but has not been verified on a real iPhone or approved by Netsky or Paperback. Back up your library before testing and use at your own risk.
+
 An unofficial compatibility patch for Netsky's McReader extension, preserving the original source ID `McReader` and incrementing the version to `2.0.13`.
 
 ## Changes
