@@ -20,6 +20,10 @@ The legacy npm dependency audit reported 25 vulnerabilities in the full build de
 
 The other sources receive a shared build compatibility update only. Their live sites, chapters and iOS behavior are **not** confirmed. This is an experimental community build, not verified by Paperback or the upstream maintainer.
 
+## Source repository
+
+The project now has a [GitHub-recognized fork with the corrected TypeScript source](https://github.com/Vishingvell/Paperback-SourceFixes-Fork/tree/compat-0.8), preserving upstream history and attribution. The distribution repository remains separate to keep the existing installation link working.
+
 ## Build
 See `compat/package.json`, `compat/src/McReader/`, `compat/prepare.mjs` and `compat/test.mjs`. The upstream TypeScript tree is checked out at the pinned revision, source-level changes are applied, and the 0.8.7 toolchain generates the release. Never hand-edit generated source.js files.
 ```sh
@@ -37,6 +41,6 @@ Add this repository URL in Paperback's external sources settings:
 
 `https://raw.githubusercontent.com/Vishingvell/Paperback-SourceFixes/main`
 
-[Source-level updates and build instructions](https://github.com/Vishingvell/Paperback-SourceFixes/tree/source-0.8). The published files are generated from TypeScript and passed the synthetic initialization and McReader fixture checks. This still is not verified on an actual iPhone or approved by the upstream developers.
+[Source-level updates and build instructions](https://github.com/Vishingvell/Paperback-SourceFixes-Fork/tree/compat-0.8). The published files are generated from TypeScript and passed the synthetic initialization and McReader fixture checks. This still is not verified on an actual iPhone or approved by the upstream developers.
 
 The repository base URL is entered inside Paperback; opening the bare raw URL in a web browser may display a 404 because it is a directory, not a webpage. The [manifest](https://raw.githubusercontent.com/Vishingvell/Paperback-SourceFixes/main/versioning.json) is the actual repository index.
