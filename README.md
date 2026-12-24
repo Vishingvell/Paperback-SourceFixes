@@ -4,6 +4,12 @@
 
 The pinned upstream revision is [25d5ae95f7da714223e593afd4d46a29a38c1bf7](https://github.com/TheNetsky/netskys-extensions/commit/25d5ae95f7da714223e593afd4d46a29a38c1bf7). The upstream LICENSE is retained; the original package metadata also declares GPL-3.0-or-later. No ownership or official endorsement is claimed.
 
+## Quick install (Paperback 0.8)
+
+**[Add to Paperback](https://vishingvell.github.io/Paperback-SourceFixes/)**
+
+Open the installation page on your iPhone or iPad, then tap **Add to Paperback** to open the app. If the GitHub Pages site is not available yet, use the manual repository URL in the Install section below.
+
 ## Changes
 - Pin compatible Cheerio 1.0.0 and its HTML parser dependencies instead of resolving newer parsers that depend on missing Base64 globals in Paperback 0.8.
 - McReader 2.0.14 implements the current catalogue API, section pagination, search and genre parsing in TypeScript.
