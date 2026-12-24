@@ -29,8 +29,8 @@ npm run bundle
 
 Add this repository URL in Paperback's external sources settings:
 
-`https://raw.githubusercontent.com/Vishingvell/paperback-mcreader-fix/main`
+`https://raw.githubusercontent.com/Vishingvell/Paperback-SourceFixes/main`
 
-[Source-level updates and build instructions](https://github.com/Vishingvell/paperback-mcreader-fix/tree/source-0.8). The published files are generated from TypeScript and passed the synthetic initialization and McReader fixture checks. This still is not verified on an actual iPhone or approved by the upstream developers.
+[Source-level updates and build instructions](https://github.com/Vishingvell/Paperback-SourceFixes/tree/source-0.8). The published files are generated from TypeScript and passed the synthetic initialization and McReader fixture checks. This still is not verified on an actual iPhone or approved by the upstream developers.
 
-The repository base URL is entered inside Paperback; opening the bare raw URL in a web browser may display a 404 because it is a directory, not a webpage. The [manifest](https://raw.githubusercontent.com/Vishingvell/paperback-mcreader-fix/main/versioning.json) is the actual repository index.
+The repository base URL is entered inside Paperback; opening the bare raw URL in a web browser may display a 404 because it is a directory, not a webpage. The [manifest](https://raw.githubusercontent.com/Vishingvell/Paperback-SourceFixes/main/versioning.json) is the actual repository index.
