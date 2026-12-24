@@ -1,0 +1,22 @@
+{
+  "buildTime": "2026-12-24T02:59:22.346Z",
+  "sources": [
+    {
+      "id": "McReader",
+      "name": "McReader",
+      "author": "Netsky",
+      "desc": "Unofficial Paperback 0.8 McReader catalogue compatibility fix",
+      "website": "https://github.com/TheNetsky",
+      "contentRating": "MATURE",
+      "version": "2.0.13",
+      "icon": "icon.png",
+      "tags": [],
+      "websiteBaseURL": "https://www.mgeko.cc",
+      "intents": 21
+    }
+  ],
+  "builtWith": {
+    "toolchain": "0.8.7",
+    "types": "0.8.7"
+  }
+}
