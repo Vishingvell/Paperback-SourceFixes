@@ -1,0 +1,58 @@
+name: Build and validate Paperback 0.8
+on:
+  push:
+    branches: [source-0.8]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: paperback-08-release
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check out exact upstream revision
+        run: |
+          git clone --no-checkout https://github.com/TheNetsky/netskys-extensions.git upstream
+          git -C upstream checkout 25d5ae95f7da714223e593afd4d46a29a38c1bf7
+          node compat/prepare.mjs upstream
+      - name: Install and compile TypeScript
+        working-directory: upstream
+        run: |
+          npm install --ignore-scripts
+          npm run bundle
+      - name: Validate generated bundles
+        shell: bash
+        run: |
+          set -euo pipefail
+          manifest=$(find upstream -path '*/node_modules' -prune -o -name versioning.json -print | head -n 1)
+          test -n "$manifest"
+          bundle=$(dirname "$manifest")
+          node compat/test.mjs "$bundle"
+          mkdir -p release
+          cp -a "$bundle"/. release/
+          cp upstream/package-lock.json release/build-package-lock.json
+          cp upstream/LICENSE release/LICENSE
+      - name: Publish validated build to existing install URL
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git worktree add --detach published origin/main
+          cp -a release/. published/
+          cp compat/RELEASE.md published/README.md
+          cp compat/index.html published/index.html
+          touch published/.nojekyll
+          rm -f published/build.mjs
+          cd published
+          git add .
+          git commit -m "Publish source-built, unverified Paperback 0.8 compatibility collection"
+          git push origin HEAD:main

@@ -1,0 +1,34 @@
+{
+  "name": "paperback-08-compat",
+  "version": "0.0.0",
+  "repositoryName": "Paperback 0.8 Compatibility (Unofficial)",
+  "description": "Unofficial, unverified compatibility updates based on the original Netsky extension collection",
+  "scripts": {
+    "bundle": "npx paperback bundle",
+    "serve": "npx paperback serve",
+    "test": "npx paperback test"
+  },
+  "author": "Netsky",
+  "license": "GPL-3.0-or-later",
+  "devDependencies": {
+    "@tsconfig/recommended": "^1.0.7",
+    "@typescript-eslint/eslint-plugin": "^5.62.0",
+    "@typescript-eslint/parser": "^5.62.0",
+    "eslint": "^7.32.0",
+    "eslint-plugin-modules-newline": "^0.0.6",
+    "typescript": "4.9.5"
+  },
+  "dependencies": {
+    "@noble/ciphers": "2.4.0",
+    "@paperback/toolchain": "0.8.7",
+    "@paperback/types": "0.8.7",
+    "cheerio": "1.0.0",
+    "html-entities": "2.5.2"
+  },
+  "overrides": {
+    "cheerio": {
+      "htmlparser2": "9.1.0",
+      "parse5": "7.1.2"
+    }
+  }
+}
