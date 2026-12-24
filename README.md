@@ -17,7 +17,9 @@ Back up Paperback first. In Settings → Extensions, add this base URL:
 
 ```text
 https://raw.githubusercontent.com/Vishingvell/paperback-mcreader-fix/main
-```, then locate McReader and update/reload the extension. Do not delete saved tracks or library items. Actual iPhone validation is still required.
+```
+
+Then locate McReader and update/reload the extension. Do not delete saved tracks or library items. Actual iPhone validation is still required.
 
 ## Validation
 
