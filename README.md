@@ -13,11 +13,11 @@ The pinned upstream revision is [25d5ae95f7da714223e593afd4d46a29a38c1bf7](https
 Open the installation page on your iPhone or iPad, then tap **Add to Paperback** to open the app. If the GitHub Pages site is not available yet, use the manual repository URL in the Install section below.
 
 ## Changes
-- **Safety cleanup:** a defunct source was removed from this distribution, including its manifest entry, bundle and icon. Existing users must manually uninstall the removed extension.
+- **Safety cleanup:** two defunct sources were removed from this distribution, including their manifest entries, bundles and icons. Existing users must manually uninstall the removed extensions.
 - ReadComicsOnline 2.0.7 uses Paperback’s native session request and detects challenge responses; successful live access inside Paperback is still unverified.
 - Pin compatible Cheerio 1.0.0 and its HTML parser dependencies instead of resolving newer parsers that depend on missing Base64 globals in Paperback 0.8.
 - McReader 2.0.14 implements the current catalogue API, section pagination, search and genre parsing in TypeScript.
-- Rebuild the entire eight-source collection with the Paperback 0.8.7 toolchain. The retained source IDs and content ratings are unchanged. Sources rated ADULT upstream are excluded.
+- Rebuild the entire seven-source collection with the Paperback 0.8.7 toolchain. The retained source IDs and content ratings are unchanged. Sources rated ADULT upstream are excluded.
 - Regression tests initialize each compiled bundle without Node Buffer or browser atob, and exercise McReader with synthetic fixtures.
 
 The legacy npm dependency audit reported 25 vulnerabilities in the full build dependency tree (including one critical); this is not a security-reviewed release, and their applicability to generated bundles has not been assessed.

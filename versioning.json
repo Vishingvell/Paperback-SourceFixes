@@ -28,19 +28,6 @@
       "intents": 21
     },
     {
-      "id": "MangaHasu",
-      "name": "MangaHasu",
-      "author": "Netsky",
-      "desc": "Unofficial, unverified compatibility update. Extension that pulls manga from mangahasu.se",
-      "website": "https://github.com/TheNetsky",
-      "contentRating": "MATURE",
-      "version": "2.0.8",
-      "icon": "icon.png",
-      "tags": [],
-      "websiteBaseURL": "https://mangahasu.me",
-      "intents": 21
-    },
-    {
       "id": "MangaHere",
       "name": "MangaHere",
       "author": "Netsky",
